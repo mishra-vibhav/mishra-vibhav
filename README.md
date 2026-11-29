@@ -22,7 +22,7 @@
 
 ```yaml
 Name: Vibhav Mishra
-Education: B.Tech Computer Science & Engineering (CGPA: 7.62) | Lovely Professional University
+Education: B.Tech Computer Science & Engineering | Lovely Professional University
 Recent Experience: LLM Post-Training Intern @ Ethara.AI
 Core Domains: Generative AI, Large Language Models (LLMs), Computer Vision, Full-Stack Architecture
 Specialized In: Fine-tuning, RLHF Alignment, Satellite Remote Sensing, Scalable Web Platforms
