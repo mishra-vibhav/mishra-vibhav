@@ -22,7 +22,7 @@
 
 ```yaml
 Name: Vibhav Mishra
-Education: B.Tech Computer Science & Engineering | Lovely Professional University
+Education: B.Tech Computer Science & Engineering (CGPA: 7.62) | Lovely Professional University
 Recent Experience: LLM Post-Training Intern @ Ethara.AI
 Core Domains: Generative AI, Large Language Models (LLMs), Computer Vision, Full-Stack Architecture
 Specialized In: Fine-tuning, RLHF Alignment, Satellite Remote Sensing, Scalable Web Platforms
@@ -96,20 +96,6 @@ Specialized In: Fine-tuning, RLHF Alignment, Satellite Remote Sensing, Scalable 
 - 🏅 **Python Development Training** — *CipherSchools*
 - ⚡ **Code Off Duty Web Hackathon** — *Lovely Professional University (48-hr sprint)*
 - 🏊 **State-Level Athletic Honors** — *Gold Medalist in Swimming & Silver Medalist in Skipping*
-
----
-
-### 🐍 Contribution Activity & Snake Game
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mishra-vibhav/mishra-vibhav/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mishra-vibhav/mishra-vibhav/output/github-snake.svg">
-  <img alt="github-snake" src="https://raw.githubusercontent.com/mishra-vibhav/mishra-vibhav/output/github-snake.svg" width="100%">
-</picture>
-
-</div>
 
 ---
 
