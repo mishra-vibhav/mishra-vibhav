@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Vibhav%20Mishra&fontSize=48&fontAlignY=38&desc=AI%20and%20Machine%20Learning%20Engineer%20%7C%20LLMs%20and%20Computer%20Vision&descSize=18&descAlignY=62&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Vibhav%20Mishra&fontSize=48&fontAlignY=38&desc=AI%20and%20Machine%20Learning%20Engineer%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=62&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=620&height=50&lines=LLM+Post-Training+and+RLHF+Alignment;Computer+Vision+and+Deep+Learning+Pipelines;Building+Autonomous+AI+Agents+with+RAG;B.Tech+CSE+at+Lovely+Professional+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=620&height=50&lines=LLM+Post-Training+and+RLHF+Alignment;Computer+Vision+and+Deep+Learning+Pipelines;Full-Stack+Web+and+Intelligent+Systems;B.Tech+CSE+at+Lovely+Professional+University" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -24,14 +24,14 @@
 Name: Vibhav Mishra
 Education: B.Tech Computer Science & Engineering (CGPA: 7.62) | Lovely Professional University
 Recent Experience: LLM Post-Training Intern @ Ethara.AI
-Core Domains: Generative AI, Large Language Models (LLMs), Computer Vision, Multimodal AI
-Specialized In: Fine-tuning, RLHF Alignment, Satellite Remote Sensing, Agentic RAG
+Core Domains: Generative AI, Large Language Models (LLMs), Computer Vision, Full-Stack Architecture
+Specialized In: Fine-tuning, RLHF Alignment, Satellite Remote Sensing, Scalable Web Platforms
 ```
 
 - 🔭 **Recent Experience:** Worked as an **LLM Post-Training Intern at Ethara.AI**, evaluating multimodal quality on Google Gemini, designing 40–50 prompts daily for fine-tuning, and optimizing post-training alignment pipelines targeting 95%+ accuracy.
 - 🛰️ **Deep Learning & CV:** Engineered satellite imagery semantic segmentation models (CNN, U-Net) deployed on Google Earth Engine with 95% accuracy.
-- 🎨 **Generative AI:** Created end-to-end comic generation pipelines fine-tuning GANs & Stable Diffusion models with transformer-based character consistency.
-- 💬 **Ask me about:** LLM fine-tuning, RAG, LangChain, PyTorch, TensorFlow, OpenCV, and prompt engineering.
+- 🌐 **Full-Stack Development:** Architected secure, production-grade web platforms with React 19, TypeScript, Node.js, Express, and PostgreSQL/Prisma.
+- 💬 **Ask me about:** LLM fine-tuning, RAG, LangChain, PyTorch, TensorFlow, TypeScript, React, and PostgreSQL.
 
 ---
 
@@ -41,7 +41,7 @@ Specialized In: Fine-tuning, RLHF Alignment, Satellite Remote Sensing, Agentic R
 
 #### Programming Languages
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,java&perline=6" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,java&perline=6" alt="Languages" />
 </a>
 
 <br/>
@@ -62,10 +62,10 @@ Specialized In: Fine-tuning, RLHF Alignment, Satellite Remote Sensing, Agentic R
 
 <br/>
 
-#### Developer Tools, Databases & Platforms
+#### Web, Databases & Developer Tools
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux&perline=6" alt="Tools" />
+    <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,postgres,prisma,git,github,vscode&perline=9" alt="Web and Tools" />
   </a>
 </p>
 <p align="center">
@@ -82,9 +82,9 @@ Specialized In: Fine-tuning, RLHF Alignment, Satellite Remote Sensing, Agentic R
 
 | Project | Description | Core Stack | Links |
 | :--- | :--- | :--- | :---: |
+| **Combat Cartel** | Production-ready business website & administrative CMS platform for an MMA gym. Features secure role-based admin panel, trial bookings protected with Cloudflare Turnstile, automated Cloudinary media asset management, and strict CSP/security configurations. | `TypeScript` `React 19` `Node.js` `Express 5` `PostgreSQL` `Prisma` `Tailwind CSS` | [Repository](https://github.com/mishra-vibhav/combat-cartel) |
 | **ML-Powered Illegal Construction Detection** | Cloud-based satellite imagery segmentation pipeline (U-Net & CNN) deployed on Google Earth Engine across 5+ diverse terrain types. Achieved **95% accuracy** on held-out test data. | `Python` `TensorFlow` `U-Net` `Google Earth Engine` `Sentinel-2` | [Repository](https://github.com/mishra-vibhav) |
 | **AI-Powered Comic & Graphic Novel Generator** | Automated pipeline converting narrative text into multi-panel comics. Fine-tuned GAN & Stable Diffusion models with transformer-based text encoders, reducing scene inconsistency by **70%**. | `Python` `NLP` `GANs` `Stable Diffusion` `Transformers` | [Repository](https://github.com/mishra-vibhav) |
-| **YouTube Video Summarizer & Translator** | End-to-end multi-algorithm summarization web app extracting audio, transcribing, and generating multi-lingual abstractive summaries with TTS output. | `Python` `Streamlit` `NLTK` `spaCy` `Hugging Face` | [Repository](https://github.com/mishra-vibhav) |
 
 ---
 
